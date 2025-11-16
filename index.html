@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Tic-Tac-Toe</h1>
+
+    <div class="controls">
+      <select id="modeSelect" title="Mode">
+        <option value="pvp">Player vs Player</option>
+        <option value="pvc">Player vs Computer</option>
+      </select>
+      <button id="restartBtn">Restart</button>
+    </div>
+
+    <div class="status" id="status">Turn: <span id="turnEl">X</span></div>
+
+    <div class="board" id="board" aria-label="Tic Tac Toe board"></div>
+
+    <div class="footer">
+      <div class="info">Score — X: <span id="scoreX">0</span> O: <span id="scoreO">0</span> Draws: <span id="scoreD">0</span></div>
+ <div class="small">Click a square to play</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
